@@ -1,0 +1,703 @@
+Country,Year,Workers
+Saudi Arabia,2014,312489.0
+United Arab Emirates,2014,350522.0
+Oman,2014,39793.0
+Qatar,2014,10042.0
+Bahrain,2014,9226.0
+Kuwait,2014,132.0
+South Korea,2014,46.0
+Malaysia,2014,20577.0
+China,2014,254.0
+Algeria,2014,36.0
+Angola,2014,1.0
+Azerbaijan,2014,22.0
+Brunei,2014,48.0
+Cameroon,2014,3.0
+Croatia,2014,0.0
+Cyprus,2014,278.0
+Gabon,2014,8.0
+Gen-Island,2014,0.0
+Germany,2014,23.0
+Greece,2014,0.0
+Guinea,2014,6.0
+Hong Kong,2014,38.0
+Iran,2014,5.0
+Iraq,2014,1041.0
+Italy,2014,1563.0
+Japan,2014,69.0
+Jordan,2014,328.0
+Kenya,2014,3.0
+Lebanon,2014,57.0
+Libya,2014,2121.0
+Morocco,2014,2.0
+Nigeria,2014,113.0
+Poland,2014,
+Romania,2014,
+Sierra Leone,2014,0.0
+Singapore,2014,76.0
+Somalia,2014,47.0
+South Africa,2014,189.0
+Spain,2014,7.0
+Sudan,2014,559.0
+Sweden,2014,16.0
+Switzerland,2014,17.0
+Syria,2014,0.0
+Tanzania,2014,72.0
+Tunisia,2014,1.0
+Türkiye,2014,15.0
+Turkmenistan,2014,0.0
+United Kingdom,2014,250.0
+United States,2014,351.0
+Uganda,2014,6.0
+West Africa,2014,0.0
+Yemen,2014,137.0
+Zambia,2014,20.0
+Others,2014,1857.0
+Saudi Arabia,2015,522750.0
+United Arab Emirates,2015,326986.0
+Oman,2015,47788.0
+Qatar,2015,12741.0
+Bahrain,2015,9029.0
+Kuwait,2015,164.0
+South Korea,2015,13.0
+Malaysia,2015,20216.0
+China,2015,355.0
+Algeria,2015,211.0
+Angola,2015,22.0
+Azerbaijan,2015,8.0
+Brunei,2015,85.0
+Cameroon,2015,2.0
+Croatia,2015,0.0
+Cyprus,2015,500.0
+Gabon,2015,0.0
+Gen-Island,2015,2.0
+Germany,2015,43.0
+Greece,2015,2.0
+Guinea,2015,10.0
+Hong Kong,2015,29.0
+Iran,2015,65.0
+Iraq,2015,709.0
+Italy,2015,431.0
+Japan,2015,82.0
+Jordan,2015,321.0
+Kenya,2015,11.0
+Lebanon,2015,33.0
+Libya,2015,8.0
+Morocco,2015,0.0
+Nigeria,2015,106.0
+Poland,2015,
+Romania,2015,
+Sierra Leone,2015,0.0
+Singapore,2015,68.0
+Somalia,2015,23.0
+South Africa,2015,140.0
+Spain,2015,0.0
+Sudan,2015,494.0
+Sweden,2015,32.0
+Switzerland,2015,15.0
+Syria,2015,0.0
+Tanzania,2015,126.0
+Tunisia,2015,5.0
+Türkiye,2015,57.0
+Turkmenistan,2015,0.0
+United Kingdom,2015,260.0
+United States,2015,350.0
+Uganda,2015,37.0
+West Africa,2015,0.0
+Yemen,2015,24.0
+Zambia,2015,12.0
+Others,2015,2206.0
+Saudi Arabia,2016,462598.0
+United Arab Emirates,2016,295647.0
+Oman,2016,45085.0
+Qatar,2016,9706.0
+Bahrain,2016,8226.0
+Kuwait,2016,770.0
+South Korea,2016,17.0
+Malaysia,2016,10625.0
+China,2016,482.0
+Algeria,2016,259.0
+Angola,2016,22.0
+Azerbaijan,2016,8.0
+Brunei,2016,85.0
+Cameroon,2016,0.0
+Croatia,2016,0.0
+Cyprus,2016,990.0
+Gabon,2016,0.0
+Gen-Island,2016,0.0
+Germany,2016,38.0
+Greece,2016,3.0
+Guinea,2016,11.0
+Hong Kong,2016,38.0
+Iran,2016,37.0
+Iraq,2016,543.0
+Italy,2016,242.0
+Japan,2016,102.0
+Jordan,2016,282.0
+Kenya,2016,15.0
+Lebanon,2016,42.0
+Libya,2016,0.0
+Morocco,2016,0.0
+Nigeria,2016,104.0
+Poland,2016,
+Romania,2016,
+Sierra Leone,2016,2.0
+Singapore,2016,33.0
+Somalia,2016,29.0
+South Africa,2016,95.0
+Spain,2016,5.0
+Sudan,2016,428.0
+Sweden,2016,19.0
+Switzerland,2016,17.0
+Syria,2016,0.0
+Tanzania,2016,50.0
+Tunisia,2016,1.0
+Türkiye,2016,95.0
+Turkmenistan,2016,2.0
+United Kingdom,2016,346.0
+United States,2016,289.0
+Uganda,2016,19.0
+West Africa,2016,3.0
+Yemen,2016,15.0
+Zambia,2016,20.0
+Others,2016,1908.0
+Saudi Arabia,2017,143363.0
+United Arab Emirates,2017,275436.0
+Oman,2017,42362.0
+Qatar,2017,11592.0
+Bahrain,2017,7919.0
+Kuwait,2017,773.0
+South Korea,2017,9.0
+Malaysia,2017,7174.0
+China,2017,457.0
+Algeria,2017,461.0
+Angola,2017,12.0
+Azerbaijan,2017,8.0
+Brunei,2017,212.0
+Cameroon,2017,1.0
+Croatia,2017,0.0
+Cyprus,2017,1729.0
+Gabon,2017,2.0
+Gen-Island,2017,0.0
+Germany,2017,64.0
+Greece,2017,2.0
+Guinea,2017,6.0
+Hong Kong,2017,54.0
+Iran,2017,100.0
+Iraq,2017,599.0
+Italy,2017,141.0
+Japan,2017,153.0
+Jordan,2017,285.0
+Kenya,2017,8.0
+Lebanon,2017,24.0
+Libya,2017,4.0
+Morocco,2017,1.0
+Nigeria,2017,75.0
+Poland,2017,
+Romania,2017,
+Sierra Leone,2017,3.0
+Singapore,2017,54.0
+Somalia,2017,49.0
+South Africa,2017,144.0
+Spain,2017,26.0
+Sudan,2017,535.0
+Sweden,2017,47.0
+Switzerland,2017,11.0
+Syria,2017,0.0
+Tanzania,2017,78.0
+Tunisia,2017,0.0
+Türkiye,2017,112.0
+Turkmenistan,2017,0.0
+United Kingdom,2017,340.0
+United States,2017,229.0
+Uganda,2017,22.0
+West Africa,2017,2.0
+Yemen,2017,17.0
+Zambia,2017,19.0
+Others,2017,1572.0
+Saudi Arabia,2018,100910.0
+United Arab Emirates,2018,208635.0
+Oman,2018,27202.0
+Qatar,2018,20993.0
+Bahrain,2018,5745.0
+Kuwait,2018,493.0
+South Korea,2018,13.0
+Malaysia,2018,9881.0
+China,2018,854.0
+Algeria,2018,213.0
+Angola,2018,11.0
+Azerbaijan,2018,20.0
+Brunei,2018,225.0
+Cameroon,2018,4.0
+Croatia,2018,0.0
+Cyprus,2018,1644.0
+Gabon,2018,0.0
+Gen-Island,2018,0.0
+Germany,2018,103.0
+Greece,2018,3.0
+Guinea,2018,11.0
+Hong Kong,2018,57.0
+Iran,2018,20.0
+Iraq,2018,756.0
+Italy,2018,86.0
+Japan,2018,258.0
+Jordan,2018,170.0
+Kenya,2018,17.0
+Lebanon,2018,27.0
+Libya,2018,8.0
+Morocco,2018,5.0
+Nigeria,2018,115.0
+Poland,2018,
+Romania,2018,
+Sierra Leone,2018,4.0
+Singapore,2018,65.0
+Somalia,2018,70.0
+South Africa,2018,57.0
+Spain,2018,67.0
+Sudan,2018,477.0
+Sweden,2018,73.0
+Switzerland,2018,5.0
+Syria,2018,3.0
+Tanzania,2018,55.0
+Tunisia,2018,0.0
+Türkiye,2018,99.0
+Turkmenistan,2018,0.0
+United Kingdom,2018,587.0
+United States,2018,339.0
+Uganda,2018,35.0
+West Africa,2018,0.0
+Yemen,2018,9.0
+Zambia,2018,17.0
+Others,2018,1998.0
+Saudi Arabia,2019,332764.0
+United Arab Emirates,2019,211270.0
+Oman,2019,28404.0
+Qatar,2019,19371.0
+Bahrain,2019,8189.0
+Kuwait,2019,126.0
+South Korea,2019,518.0
+Malaysia,2019,11327.0
+China,2019,1252.0
+Algeria,2019,118.0
+Angola,2019,29.0
+Azerbaijan,2019,45.0
+Brunei,2019,187.0
+Cameroon,2019,33.0
+Croatia,2019,4.0
+Cyprus,2019,970.0
+Gabon,2019,0.0
+Gen-Island,2019,2.0
+Germany,2019,303.0
+Greece,2019,1.0
+Guinea,2019,26.0
+Hong Kong,2019,61.0
+Iran,2019,24.0
+Iraq,2019,2306.0
+Italy,2019,20.0
+Japan,2019,391.0
+Jordan,2019,205.0
+Kenya,2019,25.0
+Lebanon,2019,12.0
+Libya,2019,17.0
+Morocco,2019,3.0
+Nigeria,2019,105.0
+Poland,2019,
+Romania,2019,
+Sierra Leone,2019,7.0
+Singapore,2019,82.0
+Somalia,2019,71.0
+South Africa,2019,104.0
+Spain,2019,208.0
+Sudan,2019,630.0
+Sweden,2019,88.0
+Switzerland,2019,24.0
+Syria,2019,13.0
+Tanzania,2019,36.0
+Tunisia,2019,10.0
+Türkiye,2019,66.0
+Turkmenistan,2019,11.0
+United Kingdom,2019,903.0
+United States,2019,505.0
+Uganda,2019,119.0
+West Africa,2019,0.0
+Yemen,2019,21.0
+Zambia,2019,32.0
+Others,2019,4838.0
+Saudi Arabia,2020,136376.0
+United Arab Emirates,2020,53676.0
+Oman,2020,10348.0
+Qatar,2020,7422.0
+Bahrain,2020,7843.0
+Kuwait,2020,419.0
+South Korea,2020,64.0
+Malaysia,2020,2301.0
+China,2020,298.0
+Algeria,2020,4.0
+Angola,2020,25.0
+Azerbaijan,2020,12.0
+Brunei,2020,32.0
+Cameroon,2020,1.0
+Croatia,2020,4.0
+Cyprus,2020,175.0
+Gabon,2020,0.0
+Gen-Island,2020,0.0
+Germany,2020,170.0
+Greece,2020,1.0
+Guinea,2020,8.0
+Hong Kong,2020,52.0
+Iran,2020,20.0
+Iraq,2020,1177.0
+Italy,2020,6.0
+Japan,2020,356.0
+Jordan,2020,54.0
+Kenya,2020,34.0
+Lebanon,2020,1.0
+Libya,2020,13.0
+Morocco,2020,0.0
+Nigeria,2020,61.0
+Poland,2020,
+Romania,2020,
+Sierra Leone,2020,0.0
+Singapore,2020,37.0
+Somalia,2020,73.0
+South Africa,2020,16.0
+Spain,2020,384.0
+Sudan,2020,263.0
+Sweden,2020,42.0
+Switzerland,2020,17.0
+Syria,2020,0.0
+Tanzania,2020,24.0
+Tunisia,2020,7.0
+Türkiye,2020,62.0
+Turkmenistan,2020,0.0
+United Kingdom,2020,804.0
+United States,2020,253.0
+Uganda,2020,31.0
+West Africa,2020,0.0
+Yemen,2020,26.0
+Zambia,2020,18.0
+Others,2020,2203.0
+Saudi Arabia,2021,155777.0
+United Arab Emirates,2021,27442.0
+Oman,2021,38350.0
+Qatar,2021,37987.0
+Bahrain,2021,12977.0
+Kuwait,2021,1607.0
+South Korea,2021,91.0
+Malaysia,2021,106.0
+China,2021,607.0
+Algeria,2021,4.0
+Angola,2021,20.0
+Azerbaijan,2021,4.0
+Brunei,2021,7.0
+Cameroon,2021,0.0
+Croatia,2021,3.0
+Cyprus,2021,1961.0
+Gabon,2021,1.0
+Gen-Island,2021,0.0
+Germany,2021,325.0
+Greece,2021,15.0
+Guinea,2021,25.0
+Hong Kong,2021,52.0
+Iran,2021,74.0
+Iraq,2021,2819.0
+Italy,2021,77.0
+Japan,2021,17.0
+Jordan,2021,334.0
+Kenya,2021,19.0
+Lebanon,2021,7.0
+Libya,2021,86.0
+Morocco,2021,12.0
+Nigeria,2021,135.0
+Poland,2021,
+Romania,2021,
+Sierra Leone,2021,1.0
+Singapore,2021,21.0
+Somalia,2021,215.0
+South Africa,2021,31.0
+Spain,2021,448.0
+Sudan,2021,315.0
+Sweden,2021,71.0
+Switzerland,2021,13.0
+Syria,2021,0.0
+Tanzania,2021,42.0
+Tunisia,2021,3.0
+Türkiye,2021,160.0
+Turkmenistan,2021,0.0
+United Kingdom,2021,1034.0
+United States,2021,551.0
+Uganda,2021,42.0
+West Africa,2021,0.0
+Yemen,2021,63.0
+Zambia,2021,24.0
+Others,2021,4305.0
+Saudi Arabia,2022,514909.0
+United Arab Emirates,2022,128477.0
+Oman,2022,82380.0
+Qatar,2022,57999.0
+Bahrain,2022,13653.0
+Kuwait,2022,2089.0
+South Korea,2022,2025.0
+Malaysia,2022,6175.0
+China,2022,673.0
+Algeria,2022,14.0
+Angola,2022,30.0
+Azerbaijan,2022,32.0
+Brunei,2022,202.0
+Cameroon,2022,6.0
+Croatia,2022,4.0
+Cyprus,2022,2906.0
+Gabon,2022,1.0
+Gen-Island,2022,0.0
+Germany,2022,664.0
+Greece,2022,579.0
+Guinea,2022,6.0
+Hong Kong,2022,75.0
+Iran,2022,61.0
+Iraq,2022,2387.0
+Italy,2022,350.0
+Japan,2022,900.0
+Jordan,2022,349.0
+Kenya,2022,28.0
+Lebanon,2022,12.0
+Libya,2022,206.0
+Morocco,2022,10.0
+Nigeria,2022,201.0
+Poland,2022,143.0
+Romania,2022,3263.0
+Sierra Leone,2022,33.0
+Singapore,2022,95.0
+Somalia,2022,217.0
+South Africa,2022,43.0
+Spain,2022,786.0
+Sudan,2022,528.0
+Sweden,2022,111.0
+Switzerland,2022,8.0
+Syria,2022,1.0
+Tanzania,2022,38.0
+Tunisia,2022,2.0
+Türkiye,2022,151.0
+Turkmenistan,2022,7.0
+United Kingdom,2022,2922.0
+United States,2022,801.0
+Uganda,2022,49.0
+West Africa,2022,0.0
+Yemen,2022,65.0
+Zambia,2022,28.0
+Others,2022,5645.0
+Saudi Arabia,2023,426951.0
+United Arab Emirates,2023,229894.0
+Oman,2023,60046.0
+Qatar,2023,55112.0
+Bahrain,2023,13345.0
+Kuwait,2023,2328.0
+South Korea,2023,1638.0
+Malaysia,2023,20905.0
+China,2023,1794.0
+Algeria,2023,30.0
+Angola,2023,35.0
+Azerbaijan,2023,138.0
+Brunei,2023,146.0
+Cameroon,2023,13.0
+Croatia,2023,38.0
+Cyprus,2023,2892.0
+Gabon,2023,0.0
+Gen-Island,2023,0.0
+Germany,2023,708.0
+Greece,2023,2914.0
+Guinea,2023,39.0
+Hong Kong,2023,122.0
+Iran,2023,148.0
+Iraq,2023,4307.0
+Italy,2023,1360.0
+Japan,2023,1184.0
+Jordan,2023,244.0
+Kenya,2023,30.0
+Lebanon,2023,19.0
+Libya,2023,58.0
+Morocco,2023,10.0
+Nigeria,2023,210.0
+Poland,2023,141.0
+Romania,2023,4947.0
+Sierra Leone,2023,3.0
+Singapore,2023,87.0
+Somalia,2023,150.0
+South Africa,2023,57.0
+Spain,2023,394.0
+Sudan,2023,173.0
+Sweden,2023,77.0
+Switzerland,2023,24.0
+Syria,2023,6.0
+Tanzania,2023,43.0
+Tunisia,2023,7.0
+Türkiye,2023,800.0
+Turkmenistan,2023,10.0
+United Kingdom,2023,16449.0
+United States,2023,909.0
+Uganda,2023,59.0
+West Africa,2023,0.0
+Yemen,2023,169.0
+Zambia,2023,54.0
+Others,2023,11408.0
+Saudi Arabia,2024,452648.0
+United Arab Emirates,2024,64130.0
+Oman,2024,81587.0
+Qatar,2024,40825.0
+Bahrain,2024,25215.0
+Kuwait,2024,2616.0
+South Korea,2024,953.0
+Malaysia,2024,5790.0
+China,2024,1886.0
+Algeria,2024,76.0
+Angola,2024,48.0
+Azerbaijan,2024,844.0
+Brunei,2024,217.0
+Cameroon,2024,209.0
+Croatia,2024,38.0
+Cyprus,2024,1172.0
+Gabon,2024,1.0
+Gen-Island,2024,0.0
+Germany,2024,730.0
+Greece,2024,1487.0
+Guinea,2024,65.0
+Hong Kong,2024,134.0
+Iran,2024,175.0
+Iraq,2024,6650.0
+Italy,2024,1049.0
+Japan,2024,1518.0
+Jordan,2024,308.0
+Kenya,2024,39.0
+Lebanon,2024,278.0
+Libya,2024,67.0
+Morocco,2024,21.0
+Nigeria,2024,242.0
+Poland,2024,42.0
+Romania,2024,1357.0
+Sierra Leone,2024,26.0
+Singapore,2024,85.0
+Somalia,2024,194.0
+South Africa,2024,64.0
+Spain,2024,1038.0
+Sudan,2024,85.0
+Sweden,2024,84.0
+Switzerland,2024,29.0
+Syria,2024,3.0
+Tanzania,2024,55.0
+Tunisia,2024,2.0
+Türkiye,2024,1557.0
+Turkmenistan,2024,29.0
+United Kingdom,2024,13695.0
+United States,2024,1077.0
+Uganda,2024,71.0
+West Africa,2024,0.0
+Yemen,2024,150.0
+Zambia,2024,82.0
+Others,2024,17766.0
+Saudi Arabia,2025,
+United Arab Emirates,2025,
+Oman,2025,
+Qatar,2025,
+Bahrain,2025,
+Kuwait,2025,
+South Korea,2025,
+Malaysia,2025,
+China,2025,
+Algeria,2025,
+Angola,2025,
+Azerbaijan,2025,
+Brunei,2025,
+Cameroon,2025,
+Croatia,2025,
+Cyprus,2025,
+Gabon,2025,
+Gen-Island,2025,
+Germany,2025,
+Greece,2025,
+Guinea,2025,
+Hong Kong,2025,
+Iran,2025,
+Iraq,2025,
+Italy,2025,
+Japan,2025,
+Jordan,2025,
+Kenya,2025,
+Lebanon,2025,
+Libya,2025,
+Morocco,2025,
+Nigeria,2025,
+Poland,2025,
+Romania,2025,
+Sierra Leone,2025,
+Singapore,2025,
+Somalia,2025,
+South Africa,2025,
+Spain,2025,
+Sudan,2025,
+Sweden,2025,
+Switzerland,2025,
+Syria,2025,
+Tanzania,2025,
+Tunisia,2025,
+Türkiye,2025,
+Turkmenistan,2025,
+United Kingdom,2025,
+United States,2025,
+Uganda,2025,
+West Africa,2025,
+Yemen,2025,
+Zambia,2025,
+Others,2025,
+Saudi Arabia,2026,294297.0
+United Arab Emirates,2026,53018.0
+Oman,2026,770.0
+Qatar,2026,35934.0
+Bahrain,2026,22387.0
+Kuwait,2026,4515.0
+South Korea,2026,323.0
+Malaysia,2026,4184.0
+China,2026,2025.0
+Algeria,2026,22.0
+Angola,2026,29.0
+Azerbaijan,2026,150.0
+Brunei,2026,178.0
+Cameroon,2026,32.0
+Croatia,2026,4.0
+Cyprus,2026,3474.0
+Gabon,2026,37.0
+Gen-Island,2026,0.0
+Germany,2026,891.0
+Greece,2026,3993.0
+Guinea,2026,110.0
+Hong Kong,2026,160.0
+Iran,2026,46.0
+Iraq,2026,3457.0
+Italy,2026,1888.0
+Japan,2026,1294.0
+Jordan,2026,491.0
+Kenya,2026,48.0
+Lebanon,2026,51.0
+Libya,2026,300.0
+Morocco,2026,23.0
+Nigeria,2026,477.0
+Poland,2026,39.0
+Romania,2026,670.0
+Sierra Leone,2026,80.0
+Singapore,2026,101.0
+Somalia,2026,343.0
+South Africa,2026,96.0
+Spain,2026,826.0
+Sudan,2026,283.0
+Sweden,2026,376.0
+Switzerland,2026,16.0
+Syria,2026,19.0
+Tanzania,2026,153.0
+Tunisia,2026,49.0
+Türkiye,2026,10284.0
+Turkmenistan,2026,2.0
+United Kingdom,2026,2311.0
+United States,2026,687.0
+Uganda,2026,155.0
+West Africa,2026,0.0
+Yemen,2026,52.0
+Zambia,2026,119.0
+Others,2026,24969.0
